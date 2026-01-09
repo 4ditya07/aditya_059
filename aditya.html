@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Shinde - College Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Aditya Shinde</h1>
+            <p class="prn">PRN: 1012412059</p>
+            <div class="dynamic-info" id="dynamicInfo"></div>
+        </header>
+
+        <div class="carousel-container">
+            <h2 class="carousel-title">Campus Gallery</h2>
+            <div class="carousel">
+                <div class="carousel-inner" id="carouselInner">
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80" alt="College Campus">
+                        <div class="carousel-caption">Beautiful College Campus</div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80" alt="Students Learning">
+                        <div class="carousel-caption">Interactive Learning Environment</div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=80" alt="Library">
+                        <div class="carousel-caption">State-of-the-Art Library</div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80" alt="Graduation">
+                        <div class="carousel-caption">Celebrating Success</div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&q=80" alt="Computer Lab">
+                        <div class="carousel-caption">Modern Computer Labs</div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" onclick="prevSlide()">‹</button>
+                    <button class="carousel-btn" onclick="nextSlide()">›</button>
+                </div>
+            </div>
+            <div class="carousel-indicators" id="indicators"></div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number" id="visitCount">0</div>
+                <div class="stat-label">Page Visits</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="timeOnPage">0s</div>
+                <div class="stat-label">Time on Page</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="dayOfYear">0</div>
+                <div class="stat-label">Day of Year</div>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Aditya Shinde | PRN: 1012412059 | College Portfolio Website</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
